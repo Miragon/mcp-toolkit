@@ -5,6 +5,7 @@ import { miragonDocs } from "@miragon/docs-starter"
 
 export default miragonDocs({
   repo: "Miragon/mcp-toolkit",
+  siteUrl: "https://miragon.github.io",
   title: "Miragon MCP Toolkit",
   description: "A collection of TypeScript libraries that support building MCP servers.",
   // No productPage: the toolkit has no page on miragon.ai. The star count stays off while the
@@ -13,8 +14,6 @@ export default miragonDocs({
   // MIT, the owner's decision; the LICENSE file and the packages' license fields come with the
   // license pull request, which merges before this site goes live.
   footerMessage: "Released under the MIT License.",
-  // VitePress appends each page's path without the base, so the hostname carries /mcp-toolkit/.
-  sitemap: { hostname: "https://miragon.github.io/mcp-toolkit/" },
   socialLinks: [
     {
       icon: "npm",
