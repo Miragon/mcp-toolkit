@@ -24,9 +24,9 @@ peerDependencyRules:
 # fix in minimumReleaseAgeExclude as name@version until it is 7 days old (CONTRIBUTING.md).
 minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
-  # The first release of the Miragon docs kit as a package, published 2026-11-19, which the docs
-  # site (docs/) moves to from its vendored copy. Comes out once it is 7 days old (2026-11-26).
-  - "@miragon/docs-starter@1.0.0"
+  # The Miragon docs kit 2.0.0 (siteUrl, sitemap and link previews), published 2026-12-07. Comes
+  # out once it is 7 days old (2026-12-14).
+  - "@miragon/docs-starter@2.0.0"
 
 # dependencies and devDependencies are exact pins; pnpm 11 reads only auth and registry settings
 # from .npmrc, so the setting lives here. The dependencies of a published package are the
