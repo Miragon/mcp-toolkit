@@ -9,6 +9,7 @@
     "typescript"
   ],
   "license": "MIT",
+  "funding": "https://github.com/sponsors/Miragon",
   "homepage": "https://miragon.github.io/mcp-toolkit/reference/core",
   "repository": {
     "type": "git",
