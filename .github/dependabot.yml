@@ -124,7 +124,7 @@ updates:
     # github-actions supports only `default-days`; the granular semver-*-days
     # keys are npm/package-manager-only per the Dependabot options reference.
     cooldown:
-      default-days: 5
+      default-days: 7
     groups:
       github-actions:
         patterns:
