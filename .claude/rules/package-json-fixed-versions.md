@@ -26,5 +26,5 @@ in `.github/workflows/ci.yml`. Dependabot does not raise a bound: it keeps a ran
 new version and moves the lockfile (`versioning-strategy: increase-if-necessary`).
 
 `scripts/dependency-ranges.test.mjs` (`pnpm test:scripts`, in `Lint + Format`) checks every rule
-above, and `miragon/pin-npm-dependencies` checks the exact pins of every manifest whose
+above, and `Miragon/actions/pin-npm-dependencies` checks the exact pins of every manifest whose
 dependencies are all exact.

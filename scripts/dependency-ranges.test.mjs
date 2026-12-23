@@ -120,7 +120,7 @@ describe("ci.yml", () => {
 
   it("has the pin action read every manifest whose dependencies are exact pins", () => {
     const pin = jobs.quality.steps.find((step) =>
-      step.uses?.startsWith("miragon/pin-npm-dependencies@"),
+      step.uses?.startsWith("Miragon/actions/pin-npm-dependencies@"),
     )
     const listed = pin.with.files.split("\n").filter(Boolean)
     const pinned = manifests.filter(
