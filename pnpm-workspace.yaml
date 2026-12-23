@@ -8,7 +8,7 @@ overrides:
   # server. An exact pin, not a range: it is the vite the Miragon docs kit (@miragon/docs-starter)
   # is built and tested with (kits/docs/example/package.json in Miragon/brand-toolbox), and it
   # moves only with a release of the kit.
-  "vitepress>vite": 6.4.5
+  "vitepress>vite": 6.4.6
 
 peerDependencyRules:
   allowedVersions:
@@ -24,9 +24,9 @@ peerDependencyRules:
 # fix in minimumReleaseAgeExclude as name@version until it is 7 days old (CONTRIBUTING.md).
 minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
-  # The Miragon docs kit 2.0.0 (siteUrl, sitemap and link previews), published 2026-12-07. Comes
-  # out once it is 7 days old (2026-12-14).
-  - "@miragon/docs-starter@2.0.0"
+  # The Miragon docs kit 3.0.0 (requires Node 26), published 2026-12-23. Comes out once it is
+  # 7 days old (2026-12-30).
+  - "@miragon/docs-starter@3.0.0"
 
 # dependencies and devDependencies are exact pins; pnpm 11 reads only auth and registry settings
 # from .npmrc, so the setting lives here. The dependencies of a published package are the
