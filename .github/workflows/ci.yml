@@ -119,6 +119,9 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      - name: Claude Code reads every AGENTS.md
+        uses: Miragon/actions/validate-agents-md@d6fa23c44e9ec42a949d73646c963928ccd88229 # v2.1.0
+
       # Every manifest whose dependencies and devDependencies are exact pins. The generator's
       # dependencies are caret ranges, as a published package's must be, so its manifest is not
       # listed; scripts/dependency-ranges.test.mjs pins its devDependencies and holds this list
