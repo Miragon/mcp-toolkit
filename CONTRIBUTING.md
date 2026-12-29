@@ -22,7 +22,7 @@ pnpm build   # first: the packages resolve each other through their built dist
 
 The workspace holds the three packages under `packages/`, the example under `examples/tasks` and
 the docs site under `docs/`.
-[`CLAUDE.md`](CLAUDE.md) describes the layout, the dependency boundaries between the packages and
+[`AGENTS.md`](AGENTS.md) describes the layout, the dependency boundaries between the packages and
 the generator's security rules; read it before changing the generator.
 
 ## Before you open a pull request
